@@ -1,0 +1,6 @@
+{
+  "name": "GhostType",
+  "description": "Realistic human typing replay simulator with typographical errors, variable speeds, and content sharing/export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
